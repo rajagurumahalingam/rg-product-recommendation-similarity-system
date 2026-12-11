@@ -1,0 +1,6 @@
+fastapi>=0.110
+uvicorn[standard]>=0.27
+gensim>=4.3
+numpy
+pandas
+scikit-learn
